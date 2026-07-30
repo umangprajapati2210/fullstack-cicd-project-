@@ -1,13 +1,13 @@
 services:
   frontend:
     build:
-      context: ./frontend
+      context: umangprajapati/frontend
       dockerfile: Dockerfile
     image: frontend:latest
 
   backend:
     build:
-      context: ./backend
+      context: umangprajapati/backend
       dockerfile: Dockerfile
     image: backend:latest
 
